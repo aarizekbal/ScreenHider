@@ -1,0 +1,4 @@
+#include <windows.h>
+
+// Application icon (id 1). Windows uses the lowest-numbered icon as the exe icon.
+1 ICON "icon.ico"

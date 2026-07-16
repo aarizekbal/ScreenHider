@@ -1,0 +1,24 @@
+# Build output
+build/
+
+# MSVC intermediates
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Binaries — never commit; users build their own (and these trip antivirus)
+*.exe
+*.dll
+
+# Generated icon preview (source is tools/make_icon.py)
+tools/icon_preview.png
+
+# Editor / OS cruft
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini
